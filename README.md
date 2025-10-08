@@ -2,5 +2,5 @@
 
 everything in master branch.
 
-npm install
+npm install/n
 npm run dev
